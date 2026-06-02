@@ -1,9 +1,9 @@
 export default function Stats() {
   const stats = [
-    { n: "928K+", l: "POIs on the map" },
-    { n: "658K+", l: "bike racks" },
-    { n: "224K+", l: "drinking fountains" },
-    { n: "150+", l: "major cities" },
+    { n: "950K+", l: "POIs on the map" },
+    { n: "674K+", l: "bike racks" },
+    { n: "229K+", l: "drinking fountains" },
+    { n: "28K+", l: "cities & towns" },
     { n: "EU", l: "coverage" },
   ];
 
@@ -32,7 +32,7 @@ export default function Stats() {
             marginBottom: 20,
           }}
         >
-          § 02 / NUMBERS — LIVE DATA / 2026.04
+          § 02 / NUMBERS — LIVE DATA / 2026.06
         </div>
         <div
           className="stats-grid"

@@ -486,9 +486,6 @@ export default function Social() {
                 </div>
               </div>
             </div>
-            <button className="btn" style={{ padding: "10px 16px", fontSize: 12 }}>
-              <Ic.Arrow s={14} /> OPEN ALL
-            </button>
           </div>
         </div>
 
@@ -522,10 +519,10 @@ export default function Social() {
               </span>
             </div>
             {[
-              { l: "Registered cyclists", v: "315" },
-              { l: "Tracked rides", v: "221" },
-              { l: "Distance covered", v: "1,189 km" },
-              { l: "Elevation gain", v: "33,880 m" },
+              { l: "Registered cyclists", v: "2,050" },
+              { l: "Tracked rides", v: "1,358" },
+              { l: "Distance covered", v: "11,811 km" },
+              { l: "Elevation gain", v: "77,275 m" },
             ].map((s, i) => (
               <div
                 key={i}
@@ -587,7 +584,7 @@ export default function Social() {
                     color: "var(--green-100)",
                   }}
                 >
-                  → IMPACT / 2026
+                  → IMPACT / TOTAL
                 </span>
               </div>
               <span
@@ -599,7 +596,7 @@ export default function Social() {
                   opacity: 0.55,
                 }}
               >
-                YTD
+                ALL-TIME
               </span>
             </div>
 
@@ -639,7 +636,7 @@ export default function Social() {
                     color: "var(--green-100)",
                   }}
                 >
-                  249
+                  1,063
                 </div>
                 <div
                   className="hx"
@@ -658,7 +655,7 @@ export default function Social() {
                 }}
               >
                 bike instead of car ·{" "}
-                <strong style={{ color: "var(--green-100)" }}>= 1,189 km</strong> emission-free
+                <strong style={{ color: "var(--green-100)" }}>= 11,811 km</strong> emission-free
               </div>
             </div>
 
@@ -677,7 +674,7 @@ export default function Social() {
                     marginBottom: 6,
                   }}
                 >
-                  <Ic.Heart s={12} />
+                  <Ic.Route s={12} />
                   <span
                     className="mono"
                     style={{
@@ -687,14 +684,14 @@ export default function Social() {
                       opacity: 0.7,
                     }}
                   >
-                    KCAL BURNED
+                    CAR TRIPS CUT
                   </span>
                 </div>
                 <div
                   className="hx"
                   style={{ fontSize: 22, letterSpacing: "-0.04em", lineHeight: 1 }}
                 >
-                  47,560
+                  2,362
                 </div>
                 <div
                   className="mono"
@@ -705,7 +702,7 @@ export default function Social() {
                     marginTop: 3,
                   }}
                 >
-                  ~132 Big Mac
+                  ~5 km each
                 </div>
               </div>
               <div style={{ padding: "14px 16px" }}>
@@ -739,7 +736,7 @@ export default function Social() {
                     color: "var(--green-100)",
                   }}
                 >
-                  11.3
+                  50.6
                 </div>
                 <div
                   className="mono"
