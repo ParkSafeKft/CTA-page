@@ -6,19 +6,19 @@ const TABS = [
   {
     n: "Explore",
     code: "EXPLORE",
-    img: "/assets/map_city.png",
+    img: "/assets/app_map.webp",
     desc: "Filter by type: only racks, only repair shops, or all together. Clustered markers, real-time opening hours.",
   },
   {
     n: "Details",
     code: "DETAIL",
-    img: "/assets/map_detail.png",
+    img: "/assets/app_summary.webp",
     desc: "For every point: photos, ratings, features (covered / monitored / 24/7), community reports.",
   },
   {
     n: "Route",
     code: "ROUTE",
-    img: "/assets/screen_nav.png",
+    img: "/assets/app_ride.webp",
     desc: "Bike-friendly navigation — bike lanes, less-trafficked routes, hills you can avoid.",
   },
 ];
@@ -121,60 +121,39 @@ export default function MapShowcase() {
             className="map-img-wrap"
             style={{
               background: "var(--ink)",
+              backgroundImage:
+                "linear-gradient(rgba(52,170,86,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(52,170,86,0.12) 1px, transparent 1px)",
+              backgroundSize: "32px 32px",
               overflow: "hidden",
               position: "relative",
-              aspectRatio: "1 / 1.15",
               borderRight: "3px solid var(--ink)",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "44px 28px",
+              minHeight: 520,
             }}
           >
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={active.img}
-              alt={active.n}
-              style={{ width: "100%", height: "100%", objectFit: "cover" }}
-            />
             <div
-              className="mono"
+              className="map-phone"
               style={{
-                position: "absolute",
-                top: 16,
-                left: 16,
-                padding: "6px 10px",
-                background: "var(--green-100)",
-                border: "2.5px solid var(--ink)",
-              }}
-            >
-              <div
-                style={{
-                  fontSize: 10,
-                  fontWeight: 700,
-                  letterSpacing: "0.08em",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: 6,
-                }}
-              >
-                <span
-                  className="blink"
-                  style={{ width: 7, height: 7, background: "var(--ink)" }}
-                />
-                LIVE / {active.code}
-              </div>
-            </div>
-            <div
-              className="mono"
-              style={{
-                position: "absolute",
-                bottom: 16,
-                right: 16,
-                padding: "6px 10px",
+                position: "relative",
+                width: "100%",
+                maxWidth: 286,
+                aspectRatio: "513 / 1112",
+                borderRadius: 40,
+                border: "3px solid var(--green-100)",
+                boxShadow: "10px 10px 0 0 rgba(52,170,86,0.5)",
+                overflow: "hidden",
                 background: "var(--ink)",
-                color: "var(--green-100)",
               }}
             >
-              <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: "0.08em" }}>
-                47.498°N / 19.040°E
-              </span>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={active.img}
+                alt={active.n}
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+              />
             </div>
           </div>
 
@@ -257,7 +236,7 @@ export default function MapShowcase() {
       <style>{`
         @media (max-width: 900px) {
           .map-grid { grid-template-columns: 1fr !important; }
-          .map-img-wrap { border-right: none !important; border-bottom: 3px solid var(--ink) !important; aspect-ratio: 4 / 5 !important; }
+          .map-img-wrap { border-right: none !important; border-bottom: 3px solid var(--ink) !important; min-height: auto !important; padding: 36px 24px !important; }
           .map-tabs { width: 100%; overflow-x: auto; }
           .map-tab-btn { min-width: auto !important; flex: 1 1 0 !important; padding: 12px 10px !important; font-size: 12px !important; }
         }
@@ -265,6 +244,8 @@ export default function MapShowcase() {
           .map-section { padding: 64px 16px !important; }
           .map-info { padding: 28px 20px !important; }
           .map-info-title { font-size: 34px !important; }
+          .map-img-wrap { padding: 32px 20px !important; }
+          .map-phone { max-width: 248px !important; }
         }
       `}</style>
     </section>

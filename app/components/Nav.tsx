@@ -6,7 +6,6 @@ export default function Nav() {
     ["Features", "#features"],
     ["Performance", "#fitness"],
     ["Community", "#social"],
-    ["Blog", "#"],
   ];
 
   return (
@@ -31,7 +30,7 @@ export default function Nav() {
           gap: 24,
         }}
       >
-        <a href="#" className="nav-logo" style={{ display: "flex", alignItems: "center", gap: 12 }}>
+        <a href="/" className="nav-logo" style={{ display: "flex", alignItems: "center", gap: 12 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/assets/logo.png"
@@ -62,9 +61,9 @@ export default function Nav() {
               {label}
             </a>
           ))}
-          <button className="btn nav-cta" style={{ padding: "10px 16px", fontSize: 12 }}>
+          <a href="#download" className="btn nav-cta" style={{ padding: "10px 16px", fontSize: 12 }}>
             <Ic.Download s={14} /> Download
-          </button>
+          </a>
         </div>
       </div>
       <style>{`

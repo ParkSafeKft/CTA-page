@@ -1,7 +1,15 @@
-const COLS: { t: string; l: string[] }[] = [
-  { t: "PRODUCT", l: ["Map", "Performance", "Challenges", "Syncs"] },
-  { t: "COMMUNITY", l: ["Blog", "Leaderboards", "Mark POI", "Discord"] },
-  { t: "COMPANY", l: ["About", "Press", "Privacy", "Terms"] },
+const SITE = "https://parksafe.hu";
+
+const COLS: { t: string; l: { label: string; href: string }[] }[] = [
+  {
+    t: "COMPANY",
+    l: [
+      { label: "About", href: `${SITE}/about` },
+      { label: "Contact", href: `${SITE}/contact` },
+      { label: "Privacy", href: `${SITE}/privacy` },
+      { label: "Terms", href: `${SITE}/terms` },
+    ],
+  },
 ];
 
 export default function Footer() {
@@ -20,7 +28,7 @@ export default function Footer() {
           className="foot-grid"
           style={{
             display: "grid",
-            gridTemplateColumns: "2fr 1fr 1fr 1fr",
+            gridTemplateColumns: "2fr 1fr",
             gap: 40,
             paddingBottom: 40,
             borderBottom: "2px solid rgba(255,255,255,0.15)",
@@ -75,9 +83,9 @@ export default function Footer() {
                 → {c.t}
               </div>
               {c.l.map((l) => (
-                <div key={l} style={{ marginBottom: 8 }}>
+                <div key={l.label} style={{ marginBottom: 8 }}>
                   <a
-                    href="#"
+                    href={l.href}
                     className="mono"
                     style={{
                       fontSize: 12,
@@ -86,7 +94,7 @@ export default function Footer() {
                       letterSpacing: "0.05em",
                     }}
                   >
-                    {l}
+                    {l.label}
                   </a>
                 </div>
               ))}
@@ -122,7 +130,7 @@ export default function Footer() {
               letterSpacing: "0.1em",
             }}
           >
-            v4.2 / 8,120 POI ● ONLINE
+            v4.2 / 950K+ POI ● ONLINE
           </div>
         </div>
       </div>

@@ -157,9 +157,9 @@ export default function Fitness() {
               }}
             >
               {[
-                { l: "Tracked rides", v: "221" },
-                { l: "Distance covered", v: "1,189" },
-                { l: "Elevation gain", v: "33.8K" },
+                { l: "Tracked rides", v: "1,358" },
+                { l: "Distance covered", v: "11,811" },
+                { l: "Elevation gain", v: "77.3K" },
               ].map((s, i) => (
                 <div
                   key={i}

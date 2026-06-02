@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Archivo, Archivo_Black, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -31,6 +31,13 @@ export const metadata: Metadata = {
   description:
     "Bike racks, repair shops, stores, drinking fountains, repair stations — on one map. Route planner, performance tracking, community challenges. One app for everyday cycling.",
   icons: { icon: "/favicon.ico" },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#0a1f12",
 };
 
 export default function RootLayout({

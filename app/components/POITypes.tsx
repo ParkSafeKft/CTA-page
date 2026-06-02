@@ -17,7 +17,7 @@ const TYPES: POI[] = [
     c: "var(--green)",
     fg: "var(--ink)",
     ic: "Bike",
-    count: "658K",
+    count: "674K",
     code: "PRK",
   },
   {
@@ -26,7 +26,7 @@ const TYPES: POI[] = [
     c: "var(--blue)",
     fg: "var(--paper)",
     ic: "Droplet",
-    count: "224K",
+    count: "229K",
     code: "WTR",
   },
   {
@@ -35,7 +35,7 @@ const TYPES: POI[] = [
     c: "var(--green-100)",
     fg: "var(--ink)",
     ic: "Wrench",
-    count: "31K",
+    count: "32K",
     code: "SRV",
   },
   {
@@ -44,7 +44,7 @@ const TYPES: POI[] = [
     c: "var(--pink)",
     fg: "var(--ink)",
     ic: "Zap",
-    count: "13K",
+    count: "14K",
     code: "RPR",
   },
   {
@@ -210,7 +210,7 @@ export default function POITypes() {
         @media (max-width: 600px) {
           .poi-section { padding: 56px 16px !important; }
           .poi-grid { grid-template-columns: 1fr !important; }
-          .poi-cell { padding: 22px !important; min-height: auto !important; border-right: none !important; border-bottom: 3px solid var(--ink) !important; }
+          .poi-cell { padding: 22px 22px 60px !important; min-height: auto !important; border-right: none !important; border-bottom: 3px solid var(--ink) !important; }
           .poi-cell:last-child { border-bottom: none !important; }
         }
       `}</style>

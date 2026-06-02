@@ -42,7 +42,7 @@ export default function Hero() {
                 letterSpacing: "0.06em",
               }}
             >
-              ● 928K+ POI / 150+ CITIES / EU
+              ● 950K+ POI / 28K+ CITIES / EU
             </span>
           </div>
 
@@ -83,8 +83,8 @@ export default function Hero() {
               paddingLeft: 18,
             }}
           >
-            Racks, repair shops, stores, drinking fountains, repair stations — on one map.
-            Route planner, performance tracking, community challenges.
+            Every bike rack, repair shop and water fountain — on one map. With route
+            planning, ride tracking and community challenges built right in.
             <strong style={{ color: "var(--ink)", display: "block", marginTop: 8 }}>
               → One app for everyday cycling.
             </strong>
@@ -99,15 +99,15 @@ export default function Hero() {
               marginBottom: 44,
             }}
           >
-            <button className="btn big">
+            <a href="https://apps.apple.com/app/id6752813986" className="btn big">
               <Ic.Apple s={18} /> App Store
-            </button>
-            <button className="btn ink big">
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.parksafe.app" className="btn ink big">
               <Ic.Play s={16} /> Google Play
-            </button>
-            <button className="btn ghost big">
+            </a>
+            <a href="#map" className="btn ghost big">
               <Ic.Map s={18} /> MAP →
-            </button>
+            </a>
           </div>
 
           <div
@@ -219,11 +219,14 @@ export default function Hero() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/assets/hero_mockup.png"
-              alt="ParkSafe app screenshot"
+              src="/assets/app_home.webp"
+              alt="ParkSafe app — home screen"
               style={{
-                width: "95%",
-                maxWidth: 460,
+                width: "auto",
+                height: "clamp(440px, 58vw, 560px)",
+                maxWidth: "100%",
+                borderRadius: 44,
+                border: "3px solid var(--ink)",
                 filter: "drop-shadow(10px 10px 0 var(--ink))",
               }}
             />
@@ -372,7 +375,9 @@ export default function Hero() {
           .hero-section { padding: 36px 16px 56px !important; }
           .hero-right { min-height: 440px !important; }
           .hero-right-bg { height: 400px !important; top: 30px !important; }
-          .hero-buttons .btn.big { padding: 14px 18px !important; font-size: 14px !important; }
+          .hero-headline { font-size: clamp(38px, 12vw, 56px) !important; }
+          .hero-buttons { flex-direction: column !important; align-items: stretch !important; gap: 10px !important; }
+          .hero-buttons .btn.big { width: 100% !important; justify-content: center !important; padding: 15px 18px !important; font-size: 15px !important; }
           .hero-sticker-1 { top: 10px !important; left: 0 !important; transform: rotate(-3deg) scale(0.82) !important; transform-origin: top left !important; }
           .hero-sticker-2 { top: 160px !important; right: 0 !important; transform: rotate(4deg) scale(0.82) !important; transform-origin: top right !important; }
           .hero-sticker-3 { bottom: 20px !important; right: 0 !important; transform: rotate(-2deg) scale(0.82) !important; transform-origin: bottom right !important; }

@@ -3,6 +3,7 @@ import { Ic } from "./Icons";
 export default function FinalCTA() {
   return (
     <section
+      id="download"
       className="cta-section"
       style={{
         padding: "120px 28px",
@@ -106,14 +107,15 @@ export default function FinalCTA() {
               paddingLeft: 18,
             }}
           >
-            <strong>928K+</strong> POI / <strong>150+</strong> major cities /{" "}
+            <strong>950K+</strong> POI / <strong>28K+</strong> cities /{" "}
             <strong>EU</strong> coverage.
           </p>
-          <div style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
-            <button className="btn ink big" style={{ fontSize: 16 }}>
+          <div className="cta-buttons" style={{ display: "flex", gap: 16, flexWrap: "wrap" }}>
+            <a href="https://apps.apple.com/app/id6752813986" className="btn ink big" style={{ fontSize: 16 }}>
               <Ic.Apple s={20} /> App Store
-            </button>
-            <button
+            </a>
+            <a
+              href="https://play.google.com/store/apps/details?id=com.parksafe.app"
               className="btn big"
               style={{
                 background: "var(--green-100)",
@@ -122,7 +124,7 @@ export default function FinalCTA() {
               }}
             >
               <Ic.Play s={18} /> Google Play
-            </button>
+            </a>
           </div>
           <div
             className="mono"
@@ -142,6 +144,8 @@ export default function FinalCTA() {
           .cta-section { padding: 60px 16px !important; }
           .cta-card { padding: 88px 22px 56px !important; box-shadow: 6px 6px 0 0 var(--ink) !important; }
           .cta-pill { padding: 0 12px !important; }
+          .cta-buttons { flex-direction: column !important; }
+          .cta-buttons .btn.big { width: 100% !important; justify-content: center !important; }
         }
         @media (max-width: 420px) {
           .cta-card { padding: 80px 18px 48px !important; }

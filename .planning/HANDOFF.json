@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-06-02T15:10:27.843Z",
+  "source": "auto-postool",
+  "partial": false,
+  "phase": null,
+  "phase_name": null,
+  "phase_dir": null,
+  "plan": null,
+  "task": null,
+  "total_tasks": null,
+  "status": "auto-checkpoint",
+  "completed_tasks": [],
+  "remaining_tasks": [],
+  "blockers": [],
+  "human_actions_pending": [],
+  "decisions": [],
+  "uncommitted_files": [
+    {
+      "status": "??",
+      "path": ".planning/"
+    }
+  ],
+  "next_action": null,
+  "context_notes": "Recent commits:\n3b604e9 @ feat: turn CTA page into branding site with real data\na10969c Merge: English site copy, wheel prizes (+150 XP, no luck), admin force-prize UI\n763ec54 feat(wheel): admin can lock next spin to TARTÓ or DÓM\ncff4edd i18n: translate site to English and switch city stat to European cities\n6792790 feat(wheel): replace SAJNOS NEM with +150 XP on red"
+}
