@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Ic } from "./Icons";
 
 export default function Nav() {
@@ -30,7 +31,7 @@ export default function Nav() {
           gap: 24,
         }}
       >
-        <a href="/" className="nav-logo" style={{ display: "flex", alignItems: "center", gap: 12 }}>
+        <Link href="/" className="nav-logo" style={{ display: "flex", alignItems: "center", gap: 12 }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/assets/logo.png"
@@ -40,7 +41,7 @@ export default function Nav() {
           <span className="hx nav-logo-text" style={{ fontSize: 24, letterSpacing: "-0.04em" }}>
             PARKSAFE<span style={{ color: "var(--green)" }}>/</span>
           </span>
-        </a>
+        </Link>
 
         <div
           className="nav-links"
